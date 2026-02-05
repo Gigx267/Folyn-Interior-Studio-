@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Curated Services | The House of Folyn</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400;1,700&family=Inter:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --luxury-gold: #C5A059;
+            --bg-black: #0A0A0A;
+            --soft-white: #F4F4F4;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-black);
+            color: var(--soft-white);
+            -webkit-font-smoothing: antialiased;
+        }
+        .serif { font-family: 'Playfair Display', serif; }
+        
+        /* Smooth Scroll Reveal */
+        .reveal {
+            animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .service-card:hover .service-img {
+            transform: scale(1.05);
+            filter: grayscale(0%);
+        }
+        .service-img {
+            transition: all 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+            filter: grayscale(100%);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed inset-x-0 top-0 z-50 px-6 py-6 md:px-12 flex items-center justify-between bg-black/40 backdrop-blur-md border-b border-white/5">
+        <div class="flex items-center gap-4 group cursor-pointer" onclick="window.location.href='index.html'">
+            <div class="border-l-2 border-[#C5A059] h-10 transition-all group-hover:h-12"></div>
+            <div class="text-[10px] font-light tracking-[0.4em] uppercase leading-tight">
+                Folyn <span class="font-bold">Designs</span> <br>
+                <span class="text-[7px] opacity-50 tracking-[0.2em]">High-End Interiors</span>
+            </div>
+        </div>
+
+        <div class="hidden md:flex gap-12 text-[10px] uppercase tracking-[0.3em] font-medium">
+            <a href="about.html" class="hover:text-[#C5A059] transition-colors">About Us</a>
+            <a href="services.html" class="text-[#C5A059]">Services</a>
+            <a href="contact.html" class="hover:text-[#C5A059] transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-20 px-6 text-center reveal">
+        <span class="text-[#C5A059] text-[10px] uppercase tracking-[0.6em] mb-4 block">The Offering</span>
+        <h1 class="serif text-5xl md:text-7xl italic font-light">Tailored Luxury</h1>
+        <p class="mt-8 text-gray-500 text-xs md:text-sm tracking-widest uppercase max-w-xl mx-auto leading-relaxed">
+            From architectural conceptualization to the final touch of silk—we provide a seamless journey into extraordinary living.
+        </p>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-6 py-20 space-y-40">
+        
+        <div class="grid md:grid-cols-2 gap-12 items-center service-card">
+            <div class="relative overflow-hidden aspect-[4/5] bg-[#111]">
+                <img src=" https://i.pinimg.com/1200x/ab/e8/09/abe80954704fef1c782236f63bdcc7ea.jpg" 
+                     alt="Interior Design" class="service-img w-full h-full object-cover">
+                <div class="absolute bottom-6 left-6 text-white z-10">
+                    <span class="serif italic text-4xl opacity-20">01</span>
+                </div>
+            </div>
+            <div class="md:pl-16">
+                <h2 class="serif text-3xl md:text-4xl mb-6">Interior Architecture <br>& Space Curation</h2>
+                <p class="text-gray-400 font-light leading-relaxed mb-8">
+                    More than just furniture placement, we redefine the bones of your home. We analyze flow, light, and volume to ensure your space breathes with purpose and elegance.
+                </p>
+                <ul class="space-y-3 text-[10px] tracking-[0.2em] uppercase text-[#C5A059] font-semibold">
+                    <li>• Structural Remodelling</li>
+                    <li>• Lighting Design & Pathing</li>
+                    <li>• Custom Millwork Sketches</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center service-card">
+            <div class="md:order-2 relative overflow-hidden aspect-[4/5] bg-[#111]">
+                <img src="https://i.pinimg.com/1200x/76/01/46/7601463cbadf23c3bd4f4644b1303695.jpg " 
+                     alt="Bespoke Furniture" class="service-img w-full h-full object-cover">
+                <div class="absolute bottom-6 right-6 text-white z-10">
+                    <span class="serif italic text-4xl opacity-20">02</span>
+                </div>
+            </div>
+            <div class="md:pr-16 md:text-right flex flex-col md:items-end">
+                <h2 class="serif text-3xl md:text-4xl mb-6">The Atelier: <br>Bespoke Furnishings</h2>
+                <p class="text-gray-400 font-light leading-relaxed mb-8 max-w-md">
+                    We source rare materials from across the globe—Italian marble, Nigerian hardwoods, and Belgian linens—to create one-of-a-kind pieces that exist nowhere else.
+                </p>
+                <ul class="space-y-3 text-[10px] tracking-[0.2em] uppercase text-[#C5A059] font-semibold">
+                    <li>• Signature Furniture Design</li>
+                    <li>• Art & Antique Procurement</li>
+                    <li>• Textile & Upholstery Selection</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center service-card">
+            <div class="relative overflow-hidden aspect-[4/5] bg-[#111]">
+                <img src=" https://i.pinimg.com/1200x/59/d3/81/59d381653461d180120520f1a499895e.jpg" 
+                     alt="Project Management" class="service-img w-full h-full object-cover">
+                <div class="absolute bottom-6 left-6 text-white z-10">
+                    <span class="serif italic text-4xl opacity-20">03</span>
+                </div>
+            </div>
+            <div class="md:pl-16">
+                <h2 class="serif text-3xl md:text-4xl mb-6">Turnkey <br>Project Management</h2>
+                <p class="text-gray-400 font-light leading-relaxed mb-8">
+                    Luxury is peace of mind. Our team oversees every contractor, delivery, and installation, ensuring the vision is executed to a millimeter of perfection.
+                </p>
+                <a href="contact.html" class="inline-block border-b border-[#C5A059] pb-2 text-[10px] uppercase tracking-[0.3em] hover:text-[#C5A059] transition-all">
+                    Inquire for full management
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="bg-[#0F0F0F] py-32 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-24">
+                <h3 class="serif text-4xl italic mb-4">The Folyn Method</h3>
+                <div class="h-[1px] w-20 bg-[#C5A059] mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="p-8 border border-white/5 hover:border-[#C5A059]/30 transition-colors">
+                    <span class="text-[#C5A059] font-bold text-xs">I.</span>
+                    <h5 class="serif mt-4 text-xl italic">The Dialogue</h5>
+                    <p class="text-gray-500 text-[11px] mt-4 leading-relaxed uppercase">A private session to understand your legacy and spatial needs.</p>
+                </div>
+                <div class="p-8 border border-white/5 hover:border-[#C5A059]/30 transition-colors">
+                    <span class="text-[#C5A059] font-bold text-xs">II.</span>
+                    <h5 class="serif mt-4 text-xl italic">The Blueprint</h5>
+                    <p class="text-gray-500 text-[11px] mt-4 leading-relaxed uppercase">Visual concepts, mood boards, and architectural drafting.</p>
+                </div>
+                <div class="p-8 border border-white/5 hover:border-[#C5A059]/30 transition-colors">
+                    <span class="text-[#C5A059] font-bold text-xs">III.</span>
+                    <h5 class="serif mt-4 text-xl italic">The Creation</h5>
+                    <p class="text-gray-500 text-[11px] mt-4 leading-relaxed uppercase">Master artisans begin work on your custom commissions.</p>
+                </div>
+                <div class="p-8 border border-white/5 hover:border-[#C5A059]/30 transition-colors">
+                    <span class="text-[#C5A059] font-bold text-xs">IV.</span>
+                    <h5 class="serif mt-4 text-xl italic">The Reveal</h5>
+                    <p class="text-gray-500 text-[11px] mt-4 leading-relaxed uppercase">A choreographed installation and final walk-through.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center bg-black">
+        <p class="text-[9px] text-gray-600 tracking-[0.6em] uppercase mb-4">
+            Folyn Designs & Homes LTD | Abuja Showroom
+        </p>
+        <a href="contact.html" class="text-[#C5A059] serif italic text-2xl hover:text-white transition-colors">
+            Begin your transformation.
+        </a>
+    </footer>
+
+</body>
+</html>

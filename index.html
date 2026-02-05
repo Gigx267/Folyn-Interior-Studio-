@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Folyn Designs - Luxury interior design studio based in Abuja">
+    <title>Folyn Designs | Nigerian Interior Design Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Playfair+Display:ital,wght@0,900;1,900&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --obsidian: #050505;
+            --blood-red: #8b0000;
+            --copper: #a67c52;
+        }
+        body {
+            background-color: var(--obsidian);
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .font-header { font-family: 'Syncopate', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+
+        .cinematic-img {
+            filter: contrast(120%) brightness(80%) sepia(20%);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .cinematic-img:hover {
+            filter: contrast(110%) brightness(100%) sepia(0%);
+            transform: scale(1.02);
+        }
+
+        .red-vignette {
+            box-shadow: inset 0 0 100px rgba(139, 0, 0, 0.3);
+        }
+
+        /* Mobile Navigation */
+        @media (max-width: 768px) {
+            .mobile-story-card {
+                min-height: 60vh;
+                margin-bottom: 20px;
+            }
+            .mobile-hero { min-height: 85vh; }
+            .mobile-section { padding: 24px 16px !important; }
+            .mobile-text-xl { font-size: 28px !important; line-height: 1.2; }
+            .mobile-text-lg { font-size: 18px !important; }
+            .mobile-gap { gap: 16px !important; }
+        }
+        
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--obsidian); }
+        ::-webkit-scrollbar-thumb { background: var(--blood-red); border-radius: 4px; }
+
+        /* Focus states for accessibility */
+        a:focus, button:focus { outline: 2px solid var(--blood-red); outline-offset: 2px; }
+    </style>
+</head>
+<body>
+
+<nav class="fixed inset-x-0 top-0 z-50 px-4 py-4 md:px-12 md:py-6 flex items-center justify-between bg-black/40 backdrop-blur-md border-b border-white/5">
+    <div class="flex items-center gap-3 group cursor-pointer">
+        <div class="border-l-2 border-[#C5A059] h-8 md:h-10 transition-all group-hover:h-10 md:group-hover:h-12"></div>
+        <div class="text-[9px] md:text-[10px] font-light tracking-[0.3em] md:tracking-[0.4em] uppercase leading-tight">
+            <div class="font-header font-bold text-base md:text-xl tracking-tighter">FOLYN.</div>
+            <span class="text-[6px] md:text-[7px] opacity-50 tracking-[0.15em] md:tracking-[0.2em] block">HIGH-END Interiors   </span>
+        </div>
+    </div>
+
+    <div class="hidden md:flex gap-12 text-[10px] uppercase tracking-[0.3em] font-medium">
+         <a href="index.html" class="hover:text-[#C5A059] transition-colors">Home </a>
+        <a href="about.html" class="hover:text-[#C5A059] transition-colors duration-300">About Us</a>
+        <a href="Services.html" class="hover:text-[#C5A059] transition-colors duration-300">Services</a>
+        <a href="conatct.html" class="hover:text-[#C5A059] transition-colors duration-300">Contact</a>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-[#C5A059] p-2">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="1.5" d="M4 8h16M4 16h16"/></svg>
+    </button>
+
+    <div id="mobileMenu" class="hidden absolute top-16 left-0 right-0 bg-black/98 backdrop-blur-lg border-b border-white/10 md:hidden">
+        <div class="flex flex-col gap-6 p-6 text-center">
+            <a href="about.html" class="text-xs uppercase tracking-[0.2em] hover:text-[#C5A059] transition-colors duration-300">About Us</a>
+            <a href="Services.html" class="text-xs uppercase tracking-[0.2em] hover:text-[#C5A059] transition-colors duration-300">Services</a>
+            <a href="contact.html" class="text-xs uppercase tracking-[0.2em] hover:text-[#C5A059] transition-colors duration-300">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+</script>
+
+    <section class="mobile-hero relative min-h-screen flex items-end md:items-center overflow-hidden pt-16 md:pt-20">
+        <div class="absolute inset-0 z-0">
+            <img src="https://i.pinimg.com/736x/81/bc/31/81bc315fcf3ff57a85fcb1045eb9d7e2.jpg " 
+                 alt="Modern interior design showcase"
+                 class="w-full h-full object-cover cinematic-img">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent md:bg-gradient-to-t md:from-black md:via-black/40 md:to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 p-4 md:p-24 w-full">
+            <span class="block text-red-700 font-header text-[10px] md:text-xs tracking-[0.8em] md:tracking-[1em] mb-3 md:mb-8">EST. 2026 / ABUJA</span>
+            <h1 class="mobile-text-xl md:text-7xl font-serif leading-tight italic tracking-tighter mb-6 md:mb-8">
+                The Art of Living Well.
+            </h1>
+            
+            <div class="mobile-gap flex flex-col gap-8 md:flex-row md:items-center md:gap-12 mt-8 md:mt-12">
+                <p class="max-w-xs text-xs md:text-base text-gray-300 leading-relaxed">
+                    Luxury interior design redefining spaces through <span class="text-white italic">timeless elegance</span>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+   
+<section id="about" class="mobile-section py-24 md:py-32 px-4 md:px-12 bg-[#080808]">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 md:gap-24 items-center">
+            <div class="order-2 md:order-1">
+                <div class="relative group">
+                    <div class="absolute -inset-3 md:-inset-4 border border-[#a67c52]/20 translate-x-2 md:translate-x-4 translate-y-2 md:translate-y-4 transition-transform group-hover:translate-x-0 group-hover:translate-y-0"></div>
+                    <div class="aspect-[4/5] bg-neutral-900 overflow-hidden relative z-10">
+                        <img loading="lazy" src="https://i.pinimg.com/736x/81/bc/31/81bc315fcf3ff57a85fcb1045eb9d7e2.jpg " class="object-cover w-full h-full transition-transform duration-[3s] group-hover:scale-110">
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="mobile-text-xl md:text-5xl mb-6 md:mb-8 italic font-serif">A Legacy of Refined Detail</h2>
+                <p class="text-gray-400 leading-relaxed mb-4 md:mb-6 font-light text-sm md:text-base">
+                    Folyn Designs & Homes LTD is a boutique studio specializing in the intersection of architectural precision and tactile comfort.
+                </p>
+                <p class="text-gray-500 text-xs md:text-sm leading-relaxed mb-8 md:mb-10 italic">
+                    "We don't simply decorate; we interpret your lifestyle into a physical symphony of materials."
+                </p>
+                <a href="services.html" class="inline-block text-[9px] md:text-[10px] uppercase tracking-[0.4em] md:tracking-[0.5em] text-[#a67c52] font-bold border-l-2 border-[#a67c52] pl-3 md:pl-4 hover:pl-4 md:hover:pl-6 transition-all">
+                    Our Philosophy
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="lux-services" class="py-20 md:py-32 px-4 md:px-12 bg-black text-white">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 border-b border-white/10 pb-8">
+            <div>
+                <span class="text-red-600 text-[10px] uppercase tracking-[0.8em] mb-4 block font-bold">The Collections</span>
+                <h2 class="text-4xl md:text-6xl font-light tracking-tighter uppercase">Signature<br/><span class="italic font-serif">Expertise</span></h2>
+            </div>
+            <p class="text-gray-400 text-[10px] md:text-xs uppercase tracking-[0.2em] max-w-xs leading-relaxed">
+                Curated installations and premium finishes for the extraordinary home.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            
+            <div class="group relative aspect-[2/3] overflow-hidden bg-neutral-900 border border-white/5">
+                <img src="https://i.pinimg.com/736x/fd/6f/59/fd6f59e5c1692c3724edd827a20dce37.jpg" 
+                     class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-red-900/40 to-orange-500/10 mix-blend-multiply opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black"></div>
+
+                <div class="absolute inset-0 p-6 flex flex-col justify-between">
+                    <div class="flex justify-between items-start">
+                        <span class="text-[10px] tracking-widest uppercase border-l border-red-600 pl-2">Service 01</span>
+                        <div class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-[8px]">●</div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-2xl font-light uppercase tracking-tighter mb-2">Interior<br/>Curation</h4>
+                        <div class="h-[1px] w-0 group-hover:w-full bg-red-600 transition-all duration-500 mb-4"></div>
+                        <p class="text-[9px] uppercase tracking-[0.3em] text-gray-300">Full Bespoke Concept</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[2/3] overflow-hidden bg-neutral-900 border border-white/5">
+                <img src=" https://i.pinimg.com/1200x/69/68/9a/69689a2bff0234c12129e31f17e8df5f.jpg" 
+                     class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-red-900/40 to-orange-500/10 mix-blend-multiply opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black"></div>
+
+                <div class="absolute inset-0 p-6 flex flex-col justify-between">
+                    <div class="flex justify-between items-start">
+                        <span class="text-[10px] tracking-widest uppercase border-l border-red-600 pl-2">Service 02</span>
+                        <div class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-[8px]">●</div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-2xl font-light uppercase tracking-tighter mb-2">Modern<br/>Remodels</h4>
+                        <div class="h-[1px] w-0 group-hover:w-full bg-red-600 transition-all duration-500 mb-4"></div>
+                        <p class="text-[9px] uppercase tracking-[0.3em] text-gray-300">Structural Redesign</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[2/3] overflow-hidden bg-neutral-900 border border-white/5">
+                <img src="https://i.pinimg.com/736x/50/4f/12/504f12b781d58b2e37336d50bce5ce00.jpg" 
+                     class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-red-900/40 to-orange-500/10 mix-blend-multiply opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black"></div>
+
+                <div class="absolute inset-0 p-6 flex flex-col justify-between">
+                    <div class="flex justify-between items-start">
+                        <span class="text-[10px] tracking-widest uppercase border-l border-red-600 pl-2">Service 03</span>
+                        <div class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-[8px]">●</div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-2xl font-light uppercase tracking-tighter mb-2">The<br/>Atelier</h4>
+                        <div class="h-[1px] w-0 group-hover:w-full bg-red-600 transition-all duration-500 mb-4"></div>
+                        <p class="text-[9px] uppercase tracking-[0.3em] text-gray-300">Rare Materials</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mt-12 flex justify-center md:justify-end">
+            <a href="#" class="text-[10px] uppercase tracking-[0.5em] text-gray-500 hover:text-red-600 transition-colors">View All Services —</a>
+        </div>
+    </div>
+</section>
+
+    <section class="mobile-section py-24 md:py-32 px-4 md:px-12 bg-black overflow-hidden">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-12 md:gap-20 items-center">
+            <div class="md:w-1/2">
+                <span class="text-[#a67c52] text-[8px] md:text-[9px] uppercase tracking-[0.5em] md:tracking-[0.6em] mb-3 md:mb-4 block font-bold">Visit Our World</span>
+                <h2 class="mobile-text-xl md:text-6xl mb-6 md:mb-8 italic font-serif leading-tight">The Showroom</h2>
+                <p class="text-gray-400 font-light mb-8 md:mb-10 max-w-sm text-sm md:text-base">
+                    Shop A5, Priceless Mall, Gwarinpa, Abuja. Experience the textures of the extraordinary.
+                </p>
+                <div class="flex flex-col gap-6">
+                    <div class="flex items-center gap-4 group cursor-pointer">
+                        <div class="w-8 md:w-10 h-[1px] bg-[#a67c52] group-hover:w-12 md:group-hover:w-16 transition-all"></div>
+                        <span class="text-[9px] md:text-[10px] uppercase tracking-widest">Book A Private Tour</span>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative w-full">
+                <div class="aspect-square bg-neutral-900 overflow-hidden copper-glow rounded-sm">
+                    <img src="https://i.pinimg.com/736x/87/20/6c/87206c94d46169225629f71f7aa62edb.jpg " class="object-cover w-full h-full opacity-60">
+                </div>
+                <div class="absolute -top-6 md:-top-10 -right-6 md:-right-10 w-32 md:w-40 h-32 md:h-40 border border-[#a67c52]/10 rounded-full animate-pulse"></div>
+            </div>
+        </div>
+    </section>
+    
+
+</body>
+</html>

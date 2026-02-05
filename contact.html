@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Contact Folyn Designs - Luxury Interior Design in Abuja">
+    <title>Inquiry | Folyn Designs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Playfair+Display:ital,wght@0,900;1,900&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --obsidian: #050505;
+            --blood-red: #e6d840;
+        }
+        body {
+            background-color: var(--obsidian);
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .font-header { font-family: 'Syncopate', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        
+        .input-field {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 1rem 0;
+            width: 100%;
+            transition: all 0.4s ease;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        .input-field:focus {
+            outline: none;
+            border-bottom-color: #edf548; /* red-600 */
+            padding-left: 10px;
+        }
+        .input-label {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.4em;
+            color: #666;
+            display: block;
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="fixed inset-x-0 top-0 z-50 px-4 py-4 md:px-12 md:py-6 flex items-center justify-between bg-black/40 backdrop-blur-md border-b border-white/5">
+    <a href="index.html" class="flex items-center gap-3 group cursor-pointer">
+        <div class="border-l-2 border-red-600 h-8 md:h-10"></div>
+        <div class="text-[9px] md:text-[10px] font-light tracking-[0.3em] uppercase">
+            <div class="font-header font-bold text-base md:text-xl tracking-tighter">FOLYN.</div>
+            <span class="text-[6px] opacity-50 block">HIGH-END</span>
+        </div>
+    </a>
+    <div class="hidden md:flex gap-12 text-[10px] uppercase tracking-[0.3em]">
+        <a href="about.html" class="hover:text-red-600 transition-colors">About Us</a>
+        <a href="Services.html" class="hover:text-red-600 transition-colors">Services</a>
+        <a href="contact.html" class="text-red-600">Contact</a>
+    </div>
+</nav>
+
+<main class="pt-32 pb-20 px-4 md:px-12">
+    <div class="max-w-7xl mx-auto">
+        <div class="border-b border-white/10 pb-12 mb-16 relative">
+            <div class="absolute top-0 right-0 w-2 h-2 border-t border-r border-red-600"></div>
+            <span class="text-red-600 text-[10px] uppercase tracking-[0.8em] mb-4 block font-bold">Contact // Ref. 00-26</span>
+            <h1 class="text-5xl md:text-8xl font-bold uppercase tracking-tighter leading-none">
+                Start a<br/><span class="italic font-serif font-light lowercase">Conversation.</span>
+            </h1>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-16">
+            <div class="lg:col-span-4 space-y-12">
+                <div>
+                    <h3 class="text-red-600 font-bold uppercase text-[10px] tracking-widest mb-6">Location</h3>
+                    <p class="text-lg font-light leading-relaxed">
+                        Shop A5, Priceless Mall,<br/>
+                        Gwarinpa, Abuja,<br/>
+                        Nigeria.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-red-600 font-bold uppercase text-[10px] tracking-widest mb-6">Digital</h3>
+                    <p class="text-lg font-light group cursor-pointer">
+                        <span class="block hover:text-red-600 transition-colors">inquiry@folyn.com</span>
+                        <span class="block hover:text-red-600 transition-colors">+234 (0) 800 FOLYN</span>
+                    </p>
+                </div>
+
+                <div class="pt-12 border-t border-white/5">
+                    <div class="flex gap-8 text-[10px] uppercase tracking-[0.3em] text-gray-500">
+                        <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                        <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-8 relative bg-neutral-900/30 p-8 md:p-12 border border-white/5">
+                <div class="absolute -top-[1px] -left-[1px] w-4 h-4 border-t border-l border-red-600"></div>
+                <div class="absolute -bottom-[1px] -right-[1px] w-4 h-4 border-b border-r border-red-600"></div>
+
+                <form action="#" class="grid md:grid-cols-2 gap-x-12 gap-y-4">
+                    <div class="col-span-1">
+                        <label class="input-label">Full Name</label>
+                        <input type="text" class="input-field" placeholder="Enter Name">
+                    </div>
+                    <div class="col-span-1">
+                        <label class="input-label">Email Address</label>
+                        <input type="email" class="input-field" placeholder="email@example.com">
+                    </div>
+                    <div class="col-span-2">
+                        <label class="input-label">Inquiry Type</label>
+                        <select class="input-field appearance-none">
+                            <option>Interior Curation</option>
+                            <option>Modern Remodel</option>
+                            <option>Strategic Consulting</option>
+                        </select>
+                    </div>
+                    <div class="col-span-2">
+                        <label class="input-label">Your Vision</label>
+                        <textarea rows="4" class="input-field" placeholder="Describe your project..."></textarea>
+                    </div>
+
+                    <div class="col-span-2 pt-12">
+                        <button class="w-full md:w-auto px-12 py-4 bg-red-600 text-white text-[10px] font-bold uppercase tracking-[0.6em] hover:bg-white hover:text-black transition-all duration-500">
+                            Submit Inquiry —
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="mt-20 border-t border-white/10 py-8 px-4 md:px-12">
+    <div class="max-w-7xl mx-auto flex justify-between items-center text-[8px] md:text-[10px] uppercase tracking-[0.4em] text-gray-600">
+        <span>© 2026 Folyn Designs & Homes</span>
+        <span class="hidden md:block">Abuja // Architectural Precision</span>
+        <span>Back to top ↑</span>
+    </div>
+</footer>
+
+</body>
+</html>
